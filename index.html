@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgroEco Pontal</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f4f4;
+}
+
+header{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+section{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin:15px 0;
+    border-radius:10px;
+}
+
+button{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>AgroEco Pontal</h1>
+<p>Agro forte, futuro sustentável</p>
+</header>
+
+<section>
+
+<div class="card">
+<h2>Sobre o Projeto</h2>
+
+<p>
+O AgroEco Pontal apresenta práticas agrícolas que ajudam a proteger o solo,
+economizar água e preservar a natureza enquanto aumentam a produção.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Dicas Sustentáveis</h2>
+
+<ul>
+<li>Utilizar irrigação eficiente.</li>
+<li>Preservar matas ciliares.</li>
+<li>Reduzir desperdício de água.</li>
+<li>Realizar rotação de culturas.</li>
+<li>Utilizar adubação orgânica.</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Quiz</h2>
+
+<p>Qual prática ajuda a conservar o solo?</p>
+
+<button onclick="resposta()">
+Ver resposta
+</button>
+
+<p id="resultado"></p>
+
+</div>
+
+</section>
+
+<footer>
+Projeto Agrinho 2026 - AgroEco Pontal
+</footer>
+
+<script>
+
+function resposta(){
+document.getElementById("resultado").innerHTML =
+"✅ Rotação de culturas ajuda a conservar o solo e reduzir pragas.";
+}
+
+</script>
+
+</body>
+</html>
